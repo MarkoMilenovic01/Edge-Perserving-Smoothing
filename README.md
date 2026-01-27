@@ -170,9 +170,9 @@ Both models show stable convergence during training.
 
 ### 🔹 Multiplicative Noise (Examples)
 
-![Multiplicative](outputs/multiplicative/denoised_1097.png)
-![Multiplicative](outputs/multiplicative/denoised_1336.png)
-![Multiplicative](outputs/multiplicative/denoised_151.png)
+![Multiplicative](outputs/multiplicative/denoised_079.png)
+![Multiplicative](outputs/multiplicative/denoised_1169.png)
+![Multiplicative](outputs/multiplicative/denoised_1172.png)
 
 ---
 
